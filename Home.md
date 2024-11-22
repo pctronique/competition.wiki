@@ -1,6 +1,6 @@
 Welcome to the competition wiki!
 
-page : https://pctronique.github.io/competition/
+page : https://pctronique.github.io/competition/www/
 
 Vous devez vous créer un compte.
 
